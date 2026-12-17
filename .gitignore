@@ -1,0 +1,17 @@
+# Executable files
+*.exe
+*.out
+
+# Backup files
+logfile_backup.txt
+
+# Object files
+*.o
+*.obj
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
